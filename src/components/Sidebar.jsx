@@ -8,11 +8,18 @@ import {
   MdReceipt,
 } from "react-icons/md";
 
-import { NavLink } from "react-router-dom";
+import { NavLink, useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 
 export default function Sidebar() {
   const { t } = useTranslation();
+  const navigate = useNavigate();
+
+  const logout = () => {
+    localStorage.removeItem("auth_token");
+    localStorage.removeItem("auth_user");
+    navigate("/login", { replace: true });
+  };
 
   const links = [
     { name: t("dashboard.home"), path: "/", icon: <MdHome /> },
@@ -49,7 +56,14 @@ export default function Sidebar() {
           ))}
         </nav>
       </div>
-      <div className="mt-6">{/* Optional: Add LanguageSwitcher here */}</div>
+      <div className="mt-6">
+        <button
+          onClick={logout}
+          className="w-full bg-red-600 text-white px-4 py-2 rounded hover:bg-red-700"
+        >
+          {t("auth.logout", { defaultValue: "Logout" })}
+        </button>
+      </div>
     </aside>
   );
 }

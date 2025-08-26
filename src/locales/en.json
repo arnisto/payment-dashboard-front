@@ -185,5 +185,23 @@
     "payment": "Payment",
     "permission": "Permission",
     "user": "User"
+  },
+  "auth": {
+    "login": "Login",
+    "subtitle": "Access your dashboard",
+    "email": "Email",
+    "password": "Password",
+    "loginSuccess": "Logged in",
+    "loginFailed": "Login failed",
+    "fillSuperadmin": "Use default Superadmin",
+    "forgot": "Forgot password?",
+    "resetTitle": "Reset Password",
+    "adminCode": "Admin reset code",
+    "newPassword": "New password",
+    "reset": "Reset",
+    "fillAll": "Please fill all fields",
+    "resetOk": "Password reset successful",
+    "resetFail": "Password reset failed",
+    "logout": "Logout"
   }
 }

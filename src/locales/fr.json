@@ -185,5 +185,23 @@
     "payment": "Paiement",
     "permission": "Autorisation",
     "user": "Utilisateur"
+  },
+  "auth": {
+    "login": "Connexion",
+    "subtitle": "Accédez à votre tableau de bord",
+    "email": "Email",
+    "password": "Mot de passe",
+    "loginSuccess": "Connecté",
+    "loginFailed": "Échec de la connexion",
+    "fillSuperadmin": "Utiliser le Superadmin par défaut",
+    "forgot": "Mot de passe oublié ?",
+    "resetTitle": "Réinitialiser le mot de passe",
+    "adminCode": "Code admin de réinitialisation",
+    "newPassword": "Nouveau mot de passe",
+    "reset": "Réinitialiser",
+    "fillAll": "Veuillez remplir tous les champs",
+    "resetOk": "Mot de passe réinitialisé avec succès",
+    "resetFail": "Échec de la réinitialisation du mot de passe",
+    "logout": "Se déconnecter"
   }
 }
