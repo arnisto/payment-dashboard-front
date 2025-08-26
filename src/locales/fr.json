@@ -1,0 +1,189 @@
+{
+  "dashboard": {
+    "title": "Tableau de Paiement",
+    "home": "Accueil",
+    "users": "Utilisateurs",
+    "bills": "Factures",
+    "payments": "Paiements",
+    "permissions": "Autorisations",
+    "logs": "Historique",
+    "profile": "Profil"
+  },
+  "common": {
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "update": "Mettre à jour",
+    "create": "Créer",
+    "creating": "Création...",
+    "add": "Ajouter"
+  },
+  "roles": {
+    "user": "Utilisateur",
+    "superadmin": "Superadmin"
+  },
+  "currency": {
+    "USD": "USD",
+    "EUR": "EUR",
+    "TND": "TND"
+  },
+  "users": {
+    "title": "Gérer les utilisateurs",
+    "subtitle": "Cette section vous permet de créer de nouveaux utilisateurs, d'attribuer des rôles, de mettre à jour les mots de passe et de supprimer des comptes. Les superadmins ont un accès complet à toutes les opérations utilisateur.",
+    "actions": {
+      "addNew": "Ajouter un utilisateur",
+      "changePasswordTitle": "Changer le mot de passe de cet utilisateur",
+      "updatePassword": "Mettre à jour le mot de passe",
+      "deleteTitle": "Supprimer définitivement cet utilisateur",
+      "add": "Ajouter l'utilisateur"
+    },
+    "table": {
+      "userId": "ID Utilisateur",
+      "email": "Email",
+      "role": "Rôle",
+      "actions": "Actions"
+    },
+    "empty": "Aucun utilisateur trouvé. Cliquez sur \"Ajouter un utilisateur\" pour en créer un.",
+    "add": {
+      "title": "Créer un nouvel utilisateur",
+      "subtitle": "Renseignez les informations ci-dessous pour ajouter un nouvel utilisateur."
+    },
+    "form": {
+      "emailPlaceholder": "Adresse e-mail",
+      "tempPasswordPlaceholder": "Mot de passe temporaire"
+    },
+    "password": {
+      "title": "Mettre à jour le mot de passe",
+      "subtitle": "Entrez un nouveau mot de passe pour cet utilisateur. Cela remplacera ses identifiants actuels.",
+      "placeholder": "Nouveau mot de passe"
+    },
+    "delete": {
+      "title": "Confirmer la suppression",
+      "subtitle": "Cette action supprimera définitivement l'utilisateur du système. Procédez avec prudence."
+    }
+  },
+  "payments": {
+    "title": "Paiements",
+    "subtitle": "Cette section affiche tous les paiements liés aux factures. Vous pouvez mettre à jour ou supprimer des paiements. Toutes les modifications sont suivies pour la transparence.",
+    "actions": {
+      "add": "Ajouter un paiement",
+      "editTitle": "Modifier le paiement",
+      "deleteTitle": "Supprimer le paiement"
+    },
+    "table": {
+      "billId": "ID Facture",
+      "amount": "Montant",
+      "method": "Méthode",
+      "date": "Date",
+      "actions": "Actions"
+    },
+    "methods": {
+      "virement": "Virement",
+      "cash": "Espèces"
+    },
+    "edit": {
+      "title": "Modifier le paiement",
+      "subtitle": "Mettez à jour le montant, la méthode ou la date du paiement. Les changements seront appliqués immédiatement."
+    },
+    "delete": {
+      "title": "Supprimer le paiement",
+      "subtitle": "Êtes-vous sûr de vouloir supprimer ce paiement ? Cette action est irréversible."
+    },
+    "add": {
+      "title": "Ajouter un nouveau paiement",
+      "subtitle": "Renseignez les détails pour enregistrer un nouveau paiement lié à une facture."
+    },
+    "form": {
+      "billId": "ID Facture",
+      "amount": "Montant"
+    }
+  },
+  "bills": {
+    "title": "Factures",
+    "subtitle": "Gérez toutes les factures clients depuis ce tableau de bord. Vous pouvez créer, mettre à jour ou supprimer des factures.",
+    "actions": {
+      "add": "Ajouter une facture",
+      "editTitle": "Modifier la facture",
+      "deleteTitle": "Supprimer la facture"
+    },
+    "table": {
+      "billId": "ID Facture",
+      "client": "Client",
+      "email": "Email",
+      "amount": "Montant",
+      "currency": "Devise",
+      "status": "Statut",
+      "actions": "Actions"
+    },
+    "status": {
+      "pending": "En attente",
+      "partially_paid": "Partiellement payée",
+      "paid": "Payée",
+      "canceled": "Annulée"
+    },
+    "add": {
+      "title": "Créer une nouvelle facture",
+      "subtitle": "Renseignez les informations du client et de facturation pour générer une nouvelle facture."
+    },
+    "edit": {
+      "title": "Modifier la facture",
+      "subtitle": "Mettez à jour les informations de facturation. Les changements seront appliqués immédiatement."
+    },
+    "delete": {
+      "title": "Supprimer la facture",
+      "subtitle": "Êtes-vous sûr de vouloir supprimer cette facture ? Cette action est irréversible et supprimera toutes les données associées."
+    },
+    "form": {
+      "clientName": "Nom du client",
+      "clientEmail": "Email du client",
+      "amount": "Montant"
+    }
+  },
+  "permissions": {
+    "title": "Autorisations",
+    "subtitle": "Attribuez des droits d'accès granulaires aux utilisateurs pour les différentes sections de la plateforme.",
+    "actions": {
+      "add": "Ajouter une autorisation",
+      "editTitle": "Modifier l'autorisation",
+      "deleteTitle": "Supprimer l'autorisation"
+    },
+    "table": {
+      "userId": "ID Utilisateur",
+      "section": "Section",
+      "read": "Lecture",
+      "write": "Écriture",
+      "delete": "Suppression",
+      "actions": "Actions"
+    },
+    "add": {
+      "title": "Ajouter une autorisation"
+    },
+    "edit": {
+      "title": "Modifier l'autorisation"
+    }
+  },
+  "logs": {
+    "title": "Historique",
+    "subtitle": "Chaque action effectuée sur la plateforme — de la création de facture à la mise à jour des autorisations — est journalisée ici pour plus de transparence.",
+    "filters": {
+      "all": "Toutes les entités",
+      "userId": "ID Utilisateur",
+      "apply": "Appliquer le filtre"
+    },
+    "table": {
+      "entity": "Entité",
+      "entityId": "ID Entité",
+      "action": "Action",
+      "userId": "ID Utilisateur",
+      "timestamp": "Horodatage"
+    },
+    "loading": "Chargement des journaux...",
+    "error": "Échec du chargement des journaux"
+  },
+  "entities": {
+    "bill": "Facture",
+    "payment": "Paiement",
+    "permission": "Autorisation",
+    "user": "Utilisateur"
+  }
+}
